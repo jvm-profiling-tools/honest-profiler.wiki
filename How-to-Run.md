@@ -6,6 +6,12 @@ To run the jvmti agent, you just use: `java -agentpath:/path/to/location/liblage
 
 ### The Gui Client
 
+To start the Gui you use:
+
+```
+./gui
+```
+
 ### The Commandline Client
 
 To view a log file at `/path/to/log.hpl` just use the following command:
