@@ -13,5 +13,5 @@ An usable and honest profiler for the JVM.
 
 * [The Profiling Approach](The Profiling Approach)
 * [How to build](How to build)
-* [Javascript Specific Docs](How to build)
+* [Javascript Specific Docs](Javascript)
 * [Architecture](Architecture)
