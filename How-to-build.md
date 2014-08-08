@@ -33,3 +33,8 @@ If you just want to compile the C++ code then the `Makefile` works independently
 of maven. You must have `$JAVA_HOME`  pointing to a JDK install in order to
 compile the C++ component because it relies on jvmti.h.
 
+## Installation
+
+After running `mvn package` you will get a zip file called `target/honest-profiler.zip`. You can extract this to a directory and run it from there.
+
+see [How to Run](How to Run) for details on how to use the profiler.
