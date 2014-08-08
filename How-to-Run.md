@@ -2,7 +2,11 @@ Once you've installed the client into a directory you need to run agent on the J
 
 ### The Agent
 
-To run the jvmti agent, you just use: `java -agentpath:/path/to/location/liblagent.so <normal-java-commandline>`
+To run the jvmti agent:
+
+```
+java -agentpath:/path/to/location/liblagent.so <normal-java-commandline>
+```
 
 ### The Gui Client
 
