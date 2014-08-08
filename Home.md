@@ -1,6 +1,9 @@
 # Honest Profiler
 
-An usable and honest profiler for the JVM.
+Honest Profiler has two main benefits over other sampling profilers on the JVM:
+
+1. It accurately profiles applications, avoiding an inherent bias towards places that have safepoints.
+2. It profiles applications with significantly lower overhead than traditional profiling techniques, making it suitable for use in production.
 
 ## As a User
 * [Why would I want to use Honest Profiler?](Motivation)
