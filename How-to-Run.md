@@ -21,5 +21,5 @@ To start the Gui you use:
 To view a log file at `/path/to/log.hpl` just use the following command:
 
 ```
-./console -file /path/to/log.hpl
+./console -log /path/to/log.hpl
 ```
