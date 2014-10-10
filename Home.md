@@ -9,6 +9,7 @@ Honest Profiler has two main benefits over other sampling profilers on the JVM:
 * [Why would I want to use Honest Profiler?](Motivation)
 * How to Install: for the moment see [How to build](How to build)
 * [How to Run](How to Run)
+* [Mailing List](https://groups.google.com/forum/#!forum/honest-profiler)
 
 ## As a Contributor
 
