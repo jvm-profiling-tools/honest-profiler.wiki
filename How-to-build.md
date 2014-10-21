@@ -17,6 +17,10 @@ To install :
 
         yaourt -S base-devel unittestpp boost boost-libs protobuf nodejs
 
+ * On Fedora:
+
+        yum install protobuf-compiler boost-devel unittest-cpp-devel npm
+
 ## Notes on JDK Version
 
 The profiling agent will happily run under OpenJDK, but in order to use the Javafx UI you
