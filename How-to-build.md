@@ -10,15 +10,15 @@ To install :
 
  * On debian/ubuntu:
 
-        sudo apt-get install cmake libunittest++-dev protobuf-compiler npm
+        sudo apt-get install cmake libunittest++-dev protobuf-compiler npm maven
 
  * On Arch Linux:
 
-        yaourt -S base-devel cmake unittestpp protobuf nodejs
+        pacman -S base-devel cmake unittestpp protobuf nodejs maven
 
  * On Fedora:
 
-        yum install cmake protobuf-compiler unittest-cpp-devel npm
+        yum install cmake protobuf-compiler unittest-cpp-devel npm maven
 
 ## Notes on JDK Version
 
