@@ -8,8 +8,9 @@ Honest Profiler has two main benefits over other sampling profilers on the JVM:
 NB: Honest Profiler relies on an internal API within the SUN/Oracle/OpenJDK JVM. We make no guarantees about it working on other JVMs.
 
 ## As a User
+
 * [Why would I want to use Honest Profiler?](Motivation)
-* How to Install: for the moment see [How to build](How to build)
+* [How to Install](How to Install)
 * [How to Run](How to Run)
 * [Mailing List](https://groups.google.com/forum/#!forum/honest-profiler)
 
