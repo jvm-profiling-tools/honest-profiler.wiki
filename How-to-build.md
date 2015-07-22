@@ -3,8 +3,8 @@
 For Java dependencies look in the `pom.xml` file, these will be installed
 automatically, apart from the protobuf compiler. Native dependencies are:
 
-unittest++ - a unit testing library
-protobuf-compiler - the compiler for protobuf messages
+ * unittest++ - a unit testing library
+ * protobuf-compiler - the compiler for protobuf messages
 
 To install :
 
