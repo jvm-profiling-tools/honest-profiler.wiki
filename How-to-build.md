@@ -26,6 +26,7 @@ The profiling agent will happily run under OpenJDK, but in order to use the Java
 need to use the Oracle JDK.
 
 ## Compiling
+Successful compilation of the C++ sources currently requires the definition of a JAVA_HOME due to JNI dependencies.
 
 ```
 cmake CMakeLists.txt
