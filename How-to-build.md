@@ -27,7 +27,7 @@ need to use the Oracle JDK.
 
 ## Compiling
 Successful compilation of the C++ sources currently requires the definition of a JAVA_HOME due to JNI dependencies.
-Successful compilation of Java code requires JAVA_HOME to support JavaFX classes, and so it is required that the JAVA_HOME points to a Sun/Oracle JDK (OpenJDK/Zulu will fail to build).
+Successful compilation of Java code requires JAVA_HOME to support JavaFX classes, and so it is required that the JAVA_HOME points to a Sun/Oracle JDK. If you want to use OpenJDK or Zulu and are running on linux then you can download nightly builds OpenJFX at https://www.chrisnewland.com/openjfx. 
 
 ```
 cmake CMakeLists.txt
