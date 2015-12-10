@@ -1,24 +1,23 @@
 ## Installing Dependencies
 
 For Java dependencies look in the `pom.xml` file, these will be installed
-automatically, apart from the protobuf compiler. Native dependencies are:
+automatically. Native dependencies are:
 
  * unittest++ - a unit testing library
- * protobuf-compiler - the compiler for protobuf messages
 
 To install :
 
  * On debian/ubuntu:
 
-        sudo apt-get install cmake libunittest++-dev protobuf-compiler npm maven
+        sudo apt-get install cmake libunittest++-dev npm maven
 
  * On Arch Linux:
 
-        pacman -S base-devel cmake unittestpp protobuf nodejs maven
+        pacman -S base-devel cmake unittestpp nodejs maven
 
  * On Fedora:
 
-        yum install cmake protobuf-compiler unittest-cpp-devel npm maven
+        yum install cmake unittest-cpp-devel npm maven
 
 ## Notes on JDK Version
 
