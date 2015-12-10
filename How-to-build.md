@@ -9,15 +9,29 @@ To install :
 
  * On debian/ubuntu:
 
-        sudo apt-get install cmake libunittest++-dev npm maven
+        sudo apt-get install cmake libunittest++-dev maven
 
  * On Arch Linux:
 
-        pacman -S base-devel cmake unittestpp nodejs maven
+        pacman -S base-devel cmake unittestpp maven
 
  * On Fedora:
 
-        yum install cmake unittest-cpp-devel npm maven
+        yum install cmake unittest-cpp-devel maven
+
+If you wish to contribute to the incomplete and experimental web based UI then you should also install npm:
+
+ * On debian/ubuntu:
+
+        sudo apt-get install npm
+
+ * On Arch Linux:
+
+        pacman -S nodejs
+
+ * On Fedora:
+
+        yum install npm
 
 ## Notes on JDK Version
 
