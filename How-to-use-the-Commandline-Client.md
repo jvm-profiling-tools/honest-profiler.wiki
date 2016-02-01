@@ -12,6 +12,6 @@ The client supports two other options:
 
 ```
  -filter VAL : set the filter to apply to commandline output
- -format VAL : set the output format, either 'flat' or 'tree'
+ -format VAL : set the output format, either 'flat_by_line', 'flat_by_method' or 'tree'
 ```
 
