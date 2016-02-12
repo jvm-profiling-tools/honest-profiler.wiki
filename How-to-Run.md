@@ -13,8 +13,8 @@ Note: "agentpath" does not equal "agentlib"
 
 | Option        | Type          | Notes |
 | ------------- | ------------- | ----- |
-| intervalMin   | int           | Wait at least this many microseconds between samples |
-| intervalMax   | int           | Wait no longer than this many microseconds between samples |
+| intervalMin   | int           | Wait at least this many milliseconds between samples |
+| intervalMax   | int           | Wait no longer than this many milliseconds between samples |
 | interval      | int           | Sets both intervalMin and intervalMax to the same value with one parameter. Consider a prime number to avoid over-sampling periodically-running methods (e.g., that run every 10 microseconds) |
 | logPath       | string        | A file path indicating where the collected data should be written |
 | start         | boolean       | "0": Do not profile on initialization (wait for dynamic call to start profiling). "1": Begin profiling as soon as possible.|
