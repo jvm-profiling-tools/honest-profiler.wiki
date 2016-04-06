@@ -18,6 +18,16 @@ Note: "agentpath" does not equal "agentlib"
 | interval      | int           | Sets both intervalMin and intervalMax to the same value with one parameter. Consider a prime number to avoid over-sampling periodically-running methods (e.g., that run every 10 microseconds) |
 | logPath       | string        | A file path indicating where the collected data should be written |
 | start         | boolean       | "0": Do not profile on initialization (wait for dynamic call to start profiling). "1": Begin profiling as soon as possible.|
+| host          | string        | local hostname or IP address to bind to for the "remote control" interface |
+| port          | int           | local TCP port number to listen on for the "remote control" interface |
+
+### Remote control
+
+A TCP socket interface has been added to the agent that enables you to start or stop profiling on demand from outside of the JVM where the agent is running, as well as to query the profiling status. To enable this feature, you must specify both the `host` and `port` agent options.
+
+You can then connect to the endpoint using a TCP client like telnet or netcat to issue commands. The available commands are `start`, `stop`, and `status` (which also prints out the log file path). For example: `echo status | nc localhost 18080` (assuming `host` option was set to localhost and `port` was set to 18080)
+
+**Note**: because there is no authentication for this interface you should probably either specify a loopback address (e.g. localhost or 127.0.0.1) or specify another address that is not publicly accessible.
 
 ## The Gui Client
 
