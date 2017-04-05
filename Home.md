@@ -16,7 +16,7 @@ NB: Honest Profiler relies on an internal API within the SUN/Oracle/OpenJDK JVM.
 
 ## As a Contributor
 
-* [The Profiling Approach](The Profiling Approach)
-* [How to build](How to build)
+* [The Profiling Approach](The-Profiling-Approach)
+* [How to build](How-to-build)
 * [Javascript Specific Docs](Javascript)
 * [Architecture](Architecture)
