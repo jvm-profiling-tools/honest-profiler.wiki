@@ -11,7 +11,7 @@ NB: Honest Profiler relies on an internal API within the SUN/Oracle/OpenJDK JVM.
 
 * [Why would I want to use Honest Profiler?](Motivation)
 * Download from <http://insightfullogic.com/honest-profiler.zip> and unzip
-* [How to Run](How to Run)
+* [How to Run](How-to-Run)
 * [Mailing List](https://groups.google.com/forum/#!forum/honest-profiler)
 
 ## As a Contributor
