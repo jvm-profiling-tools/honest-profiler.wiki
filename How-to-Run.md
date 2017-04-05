@@ -50,4 +50,4 @@ To start the Gui you use:
 
 ## The Commandline Client
 
-See [How to use the Commandline Client](How to use the Commandline Client)
+See [How to use the Commandline Client](How-to-use-the-Commandline-Client)
