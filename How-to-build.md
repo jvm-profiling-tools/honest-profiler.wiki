@@ -19,20 +19,6 @@ To install :
 
         dnf install cmake unittest-cpp-devel maven pkgconfig
 
-If you wish to contribute to the incomplete and experimental web based UI then you should also install npm:
-
- * On debian/ubuntu:
-
-        sudo apt-get install npm
-
- * On Arch Linux:
-
-        pacman -S nodejs
-
- * On Fedora:
-
-        yum install npm
-
 ## Notes on JDK Version
 
 The profiling agent will happily run under OpenJDK, but in order to use the Javafx UI you
