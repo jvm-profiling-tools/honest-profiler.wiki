@@ -57,4 +57,4 @@ UNITTEST_INCLUDE_DIRS="/usr/include/unittest++/" UNITTEST_LIBRARIES="UnitTest++"
 
 After running `mvn package` you will get a zip file called `target/honest-profiler.zip`. You can extract this to a directory and run it from there.
 
-see [How to Run](How to Run) for details on how to use the profiler.
+see [How to Run](How-to-Run) for details on how to use the profiler.
