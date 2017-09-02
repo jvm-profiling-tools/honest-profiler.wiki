@@ -19,7 +19,8 @@ To install :
 
         dnf install cmake unittest-cpp-devel maven pkgconfig
 
- * On OS X
+ * On OS X:
+
         Install cmake (build from source or use a package manager) and unittest-cpp. This will require autoconf, automake and libtool as well if installing from source.
 
 ## Notes on JDK Version
