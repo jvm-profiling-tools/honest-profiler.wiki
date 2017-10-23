@@ -48,6 +48,8 @@ To start the Gui you use:
 ./gui
 ```
 
+On Linux you will need to install javafx first. It comes bundled with Oracle Java, but not with OpenJDK. On Debian/Ubuntu systems install the 'openjfx' package.
+
 ## The Commandline Client
 
 See [How to use the Commandline Client](How-to-use-the-Commandline-Client)
