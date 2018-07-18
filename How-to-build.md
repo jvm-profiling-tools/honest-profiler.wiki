@@ -25,8 +25,8 @@ To install :
 
 ## Notes on JDK Version
 
-The profiling agent will happily run under OpenJDK, but in order to use the Javafx UI you
-need to use the Oracle JDK.
+The profiling agent will happily run under Hotspot OpenJDK, but in order to use the Javafx UI you
+need to use the Oracle JDK. Other JVMs like IBM J9 are not supported at this point in time.
 
 ## Compiling
 Successful compilation of the C++ sources currently requires the definition of a JAVA_HOME due to JNI dependencies.
