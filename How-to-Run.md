@@ -23,7 +23,7 @@ Note: "agentpath" does not equal "agentlib"
 | maxFrames     | int           | Max number of stack frames to capture per trace | ? |
 
 ### Remote control
-**Note:** Remote control interface is not available on Apple and FreeBSD
+**Note:** Remote control interface is not available on macOS and FreeBSD
 
 A TCP socket interface has been added to the agent that enables you to start or stop profiling on demand from outside of the JVM where the agent is running, as well as to query the profiling status. To enable this feature, you must specify both the `host` and `port` agent options.
 
